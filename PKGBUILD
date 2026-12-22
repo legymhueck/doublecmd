@@ -1,8 +1,8 @@
 # Maintainer: MicLeh <micleh at proton dot me>
 pkgname=doublecmd-qt6-bin
 _pkgname=doublecmd
-pkgver=1.2.8
-pkgrel=3
+pkgver=1.2.12
+pkgrel=1
 pkgdesc="Twin-panel (commander-style) file manager (Qt6, prebuilt binary)"
 arch=('x86_64')
 url="https://doublecmd.sourceforge.io/"
@@ -56,7 +56,7 @@ source=(
     "https://raw.githubusercontent.com/${_pkgname}/${_pkgname}/v${pkgver}/install/linux/org.doublecmd.root.policy"
 )
 sha512sums=(
-    '6bffd9b0256eae7ef12543e8350b2d5d3f0d36b155f0de5b36177e1f9c945f60b31ec82fbd7c7b98a0811409212743418f235927fae66e933f03a20f65ea4e8c'
+    '9b16127848b084f55e156c2a67da9f24e938208b0a40b5b974272e4985a2c9defa21b2d1ecee3a26ce47c074538dc975ebe74fc88303517a925b7fca41a41abc'
     'a2e56171e34a752e0e9be4ba8aed83c8ad710248680fca5ae10c16b9f36d3ca25f6057deec35db31e2b59149de5d4f6bc3b94a3896d9913c06c205f3e29327c8'
     '2a82b0578c7428d4e2df6aadf09041f71b7bfed2773f62658b461309f18d6a444bc68fda24f58709d6ddcf166b95047ec6d261c4222b0cae0bfbcb14e7381f13'
     'b10ec792a3ccf978544b1b10e05ce9c6477008b3230ff89dc49084c7337e6df3f45cb36a0dc2675316609dcbf18d406d039f09cc0d5abb77f0d76179bad97200'
